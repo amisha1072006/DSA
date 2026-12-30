@@ -10,6 +10,8 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
+        // TC = O(n), SC = O(1)
+
         ListNode slow = head;
         ListNode fast = head;
         while(fast != null && fast.next != null){
